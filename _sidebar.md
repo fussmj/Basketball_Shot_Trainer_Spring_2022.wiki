@@ -1,5 +1,5 @@
 **wiki** 
-[Home]
+[Home](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki)
 
 
 
