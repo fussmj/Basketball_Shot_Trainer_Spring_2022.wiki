@@ -12,7 +12,7 @@
 **Explanation of Python Scripts and Jupyter Notebook Files**
 * [BST_MAIN](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/BST_MAIN.ipynb)
 * [ball_tracking](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/ball_tracking)
-* [pose_tracking]()
-* [classes]()
+* [pose_tracking](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/pose_tracking)
+* [classes](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/Classes)
 
 
