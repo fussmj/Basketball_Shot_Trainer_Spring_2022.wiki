@@ -9,4 +9,10 @@
 * [Booting the Raspberry Pi for the First Time](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/Booting-the-Raspberry-Pi-for-the-First-Time)
 * [Setting up your environment on your Raspberry Pi 4](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/Setting-up-your-environment-on-your-Raspberry-Pi-4)
 
+**Explanation of Python Scripts and Jupyter Notebook Files**
+* [BST_MAIN](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/_new)
+* [ball_tracking]()
+* [pose_tracking]()
+* [classes]()
+
 
