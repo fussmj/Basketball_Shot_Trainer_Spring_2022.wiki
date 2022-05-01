@@ -1,3 +1,6 @@
+### Ball Tracking Classes
+The method that was being used to find the ball in the image originally was best on a pretrained deep neural network that was very good at identifying a ball in an image, but was not very fast. Late in the semester is when the ball_tracking.py script was written containing the process for identifying the ball's location using a completely different method. This means that some of the classes that were written previously can no longer be used.
+
 ### Trajectory Prediction Calculation
 This project will need to predict approximately where the ball is goin to land relative to the basket. For this we will need the ball's velocity. By calculating the differences in position of the ball from frame to frame. Each image can be timestamped to determine the time difference between frames. That can determine the trajectory of the ball form left to right and up to down. To determine if the ball is moving closer or further from the camera the size of the predicted ball in the image can be used. For all of these calculations you will need to take a rolling average of the size since there is some error in the algorithm's predictions. How many positions to average should be determined experimentally.
 
