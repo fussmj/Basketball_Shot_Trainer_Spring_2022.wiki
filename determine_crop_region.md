@@ -8,3 +8,7 @@ Determines the region to crop the image for the model to run inference on.
   the distances between each joints and the center point.
   When the model is not confident with the four torso joint predictions, the
   function returns a default crop which is the full image padded to square.
+
+
+
+source - [Tensorflow](https://www.tensorflow.org/hub/tutorials/movenet)
