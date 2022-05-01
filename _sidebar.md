@@ -25,9 +25,11 @@
 * [crop_and_resize](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/crop_and_resize)
 * [run_inference](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/run_inference)
 
-**Summary and Future Work**
-* [Summary](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/summary)
+**Final Discussions**
+* [Project State](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/summary)
+* [Material That was Learned](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/Material-That-was-Learned)
 * [Future work](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/future-work)
+* [VERY USEFUL RESOURCES](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/VERY-USEFUL-RESOURCES)
 
 
 
