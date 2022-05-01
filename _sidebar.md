@@ -16,12 +16,17 @@
 
 **Classes and Methods**
 * [VideoStream](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/_new)
-* [detect]()
+* [_keypoints_and_edges_for_display]()
 * [draw_prediction_on_image]()
+* [init_crop_region]()
 
 **Future Work**
 * [Trajectory Prediction Calculation]()
 * [Joint Angle Calculations]()
 * [Reading and Writing Individual Player Performance Data]()
+* [torso_visible]()
+* []()
+* []()
+* []()
 
 
