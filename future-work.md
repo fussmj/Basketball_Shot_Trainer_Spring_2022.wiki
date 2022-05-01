@@ -12,3 +12,6 @@ This simply requires determining a good format for player performance data and w
 
 ### Providing User Feedback
 The results achieved from running a the program should be compared to a predefined, known correct shooting form. It should also take into consideration the player's past performance.
+
+### Figuring Things Out
+I found a lot of resources that taught me everything about how to do what has been done so far. I also researched how to accomplish many of the future tasks but wasn't able to implement them in time. All of these resources are provided with descriptions on the [resources](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/VERY-USEFUL-RESOURCES) page
