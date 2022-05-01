@@ -14,12 +14,66 @@ This is another one that can be difficult to install if you are unfamiliar with 
 
 [https://qengineering.eu/install-tensorflow-2-lite-on-raspberry-64-os.html](https://qengineering.eu/install-tensorflow-2-lite-on-raspberry-64-os.html)
 
-## Image Processing Information and Tutorials
-
-## Other Helpful Python Tools
-
 ### General Software Packages
 
 You may have noticed that the previous two installation guides come from the same website. I have found Qengineering to be hands down the most in-depth and useful resource for learning how to install image processing libraries on the raspberry pi.
+
+### MoveNet Machine Learning Models
+
+While this isn't actually a software package, the model that is used for pose estimation can be downloaded from
+
+[https://tfhub.dev/google/movenet/singlepose/lightning/4](https://tfhub.dev/google/movenet/singlepose/lightning/4)
+
+## Information and Tutorials
+
+### OpenCV
+
+This is a really good starting point for learning OpenCV. 
+
+[https://learnopencv.com/getting-started-with-opencv/](https://learnopencv.com/getting-started-with-opencv/)
+
+### Ball Tracking with Computer Vision
+
+The first implementation of ball tracking depended on a deep learning network. This tutorial walks you through how to do that. It isn't being used currently but might still contain helpful information
+
+[https://pyimagesearch.com/2015/09/14/ball-tracking-with-opencv/](https://pyimagesearch.com/2015/09/14/ball-tracking-with-opencv/)
+
+### Ball Tracking with OpenCV
+
+This is a ball tracking method that is similar to what is currently used. 
+
+[https://www.instructables.com/Raspberry-Pi-Ball-tracking/](https://www.instructables.com/Raspberry-Pi-Ball-tracking/)
+
+### Pose Estimation Tutorial
+
+A tutorial provided by tensorflow for using the models that they offer. This is the source for many of the methods in use
+
+[https://www.tensorflow.org/hub/tutorials/movenet](https://www.tensorflow.org/hub/tutorials/movenet)
+
+
+
+## Other Helpful Python Tools
+
+### A Python Cheat Sheet
+
+This one is self explanatory.
+
+[https://piazza.com/class_profile/get_resource/jde6vr6f8rk2b6/je4qxiv06m923z](https://piazza.com/class_profile/get_resource/jde6vr6f8rk2b6/je4qxiv06m923z)
+
+### Virtual Environments
+
+1. A beginner's guide for virtual environments
+
+[https://realpython.com/python-virtual-environments-a-primer/#using-virtual-environments](https://realpython.com/python-virtual-environments-a-primer/#using-virtual-environments)
+
+1. A guide to managing multiple versions of python using pyenv
+
+[https://realpython.com/intro-to-pyenv/#using-pyenv-to-install-python](https://realpython.com/intro-to-pyenv/#using-pyenv-to-install-python)
+
+
+
+
+
+
 
 
