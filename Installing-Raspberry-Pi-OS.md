@@ -1,4 +1,3 @@
-## Installing Raspberry Pi OS
 
 # Installation Steps
 1. We will first need to load a boot image onto the micro SD card from your PC. Start by downloading the Raspberry Pi Imager application from https://www.raspberrypi.com/software/
