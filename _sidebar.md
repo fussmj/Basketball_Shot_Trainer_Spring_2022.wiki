@@ -15,4 +15,10 @@
 * [pose_tracking](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/pose_tracking)
 * [classes](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/Classes)
 
+**Explanation of Classes**
+
+**Explanation of Methods**
+
+**Future Work**
+
 
