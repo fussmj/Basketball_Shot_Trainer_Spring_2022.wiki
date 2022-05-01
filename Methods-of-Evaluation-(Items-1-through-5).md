@@ -13,4 +13,12 @@
     * can find the person in the image and determine the coordinates of human position keypoints
     * there are dozens of classes and methods created for continuation of development 
 
-5. 
+5. The assessment protocol for a complete prototype are as follows:
+    * correctly identifies location of ball in image
+    * correctly predicts the trajectory of ball relative to the location of the basket
+    * correctly identifies the keypoints of the person in the image
+    * accurately calculates angles of the player's joints
+    * displays video in real time
+    * provides useful user feedback for what needs to be done to improve shot performance
+    * keeps a history of individual players' performance
+    * ability to provide historical data about user performance (plots/charts)
