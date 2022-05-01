@@ -1,0 +1,3 @@
+### Current State of the Project
+
+All of the legwork is done for image processing. The code that is there is fairly concise and has been documented in this wiki. A reliable software environment has been established and instruction provided on how to replicate. The same goes for the setup of the hardware. There is no more work that needs to be done for hardware except drilling the raspberry pi mount to the stand.
