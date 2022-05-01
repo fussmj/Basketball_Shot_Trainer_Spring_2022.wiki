@@ -44,6 +44,14 @@ This is a ball tracking method that is similar to what is currently used.
 
 [https://www.instructables.com/Raspberry-Pi-Ball-tracking/](https://www.instructables.com/Raspberry-Pi-Ball-tracking/)
 
+### Trajectory Calculation
+
+Here is another tutorial that walks you through finding a ball in an image. It then goes into detail pertaining to how to predict future positions of the ball. This has not yet been implemented in the project and this guide is where I personally intended to start. This guide uses a machine learning approach for determining the position of the ball.
+
+[https://paulminogue.com/index.php/2020/06/22/using-opencv-scipy-and-scikit-learn-to-develop-a-simple-gaelic-football-tracking-system/](https://paulminogue.com/index.php/2020/06/22/using-opencv-scipy-and-scikit-learn-to-develop-a-simple-gaelic-football-tracking-system/)
+
+
+
 ### Pose Estimation Tutorial
 
 A tutorial provided by tensorflow for using the models that they offer. This is the source for many of the methods in use
