@@ -16,9 +16,14 @@
 
 **Classes and Methods**
 * [VideoStream](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/_new)
-* [_keypoints_and_edges_for_display]()
-* [draw_prediction_on_image]()
-* [init_crop_region]()
+* [_keypoints_and_edges_for_display](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/_keypoints_and_edges_for_display)
+* [draw_prediction_on_image](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/draw_prediction_on_image)
+* [init_crop_region](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/init_crop_region)
+* [torso_visible](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/torso_visible)
+* [determine_torso_and_body_range](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/determine_torso_and_body_range)
+* [determine_crop_region](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/determine_crop_region)
+* [crop_and_resize](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/crop_and_resize)
+* [run_inference](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/run_inference)
 
 **Future Work**
 * [Trajectory Prediction Calculation]()
