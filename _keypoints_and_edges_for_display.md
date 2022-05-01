@@ -25,3 +25,7 @@ Returns high confidence keypoints and edges for visualization.
       * the coordinates of all skeleton edges of all detected entities;
 
       * the colors in which the edges should be plotted.
+
+
+
+source - [Tensorflow](https://www.tensorflow.org/hub/tutorials/movenet)
