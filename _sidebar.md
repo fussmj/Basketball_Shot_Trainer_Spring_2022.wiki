@@ -13,12 +13,15 @@
 * [BST_MAIN](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/BST_MAIN.ipynb)
 * [ball_tracking](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/ball_tracking)
 * [pose_tracking](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/pose_tracking)
-* [classes](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/Classes)
 
-**Explanation of Classes**
-
-**Explanation of Methods**
+**Classes and Methods**
+* [VideoStream](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/_new)
+* [detect]()
+* [draw_prediction_on_image]()
 
 **Future Work**
+* [Trajectory Prediction Calculation]()
+* [Joint Angle Calculations]()
+* [Reading and Writing Individual Player Performance Data]()
 
 
