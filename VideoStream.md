@@ -1,7 +1,9 @@
 **class VideoStream:**
-    **Description** - a camera object that continuously updates input from the camera in parallel with other system operations
 
-    **Methods:**
+    Description - a camera object that continuously updates input from the camera in parallel with other system operations
+
+    Methods:
+
         init - initializes class object
             args:
                 resolution - a tuple representing the desired width and height of the image
