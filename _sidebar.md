@@ -7,4 +7,5 @@
 * [Installing Raspberry Pi OS](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/Installing-Raspberry-Pi-OS)
 * [Booting the Raspberry Pi for the First Time](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/Booting-the-Raspberry-Pi-for-the-First-Time)
 * [Setting up your environment on your Raspberry Pi 4](wiki link)
+* [Spring 2022 Independent Study Methods of Evaluation](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/Methods-of-Evaluation-(Items-1-through-5))
 
