@@ -74,7 +74,7 @@ This one is self explanatory.
 
 [https://realpython.com/python-virtual-environments-a-primer/#using-virtual-environments](https://realpython.com/python-virtual-environments-a-primer/#using-virtual-environments)
 
-1. A guide to managing multiple versions of python using pyenv
+2. A guide to managing multiple versions of python using pyenv
 
 [https://realpython.com/intro-to-pyenv/#using-pyenv-to-install-python](https://realpython.com/intro-to-pyenv/#using-pyenv-to-install-python)
 
