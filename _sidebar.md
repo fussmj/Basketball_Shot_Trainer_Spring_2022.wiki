@@ -15,7 +15,7 @@
 * [pose_tracking](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/pose_tracking)
 
 **Classes and Methods**
-* [VideoStream](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/_new)
+* [VideoStream](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/VideoStream)
 * [_keypoints_and_edges_for_display](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/_keypoints_and_edges_for_display)
 * [draw_prediction_on_image](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/draw_prediction_on_image)
 * [init_crop_region](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/init_crop_region)
@@ -26,12 +26,7 @@
 * [run_inference](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/run_inference)
 
 **Future Work**
-* [Trajectory Prediction Calculation]()
-* [Joint Angle Calculations]()
-* [Reading and Writing Individual Player Performance Data]()
-* [torso_visible]()
-* []()
-* []()
-* []()
+* [Future work](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/future-work)
+
 
 
