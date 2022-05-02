@@ -11,3 +11,5 @@ There is not a method here that has to be followed exactly. We are aiming for an
     * time - frame rate calculations
     * matplotlib - math operations and plotting
     * threading - parallel operations so that the video stream can be handled seperately
+
+***Instructions for software installation are provided on the [resources](https://github.com/fussmj/Basketball_Shot_Trainer_Spring_2022/wiki/VERY-USEFUL-RESOURCES) page
