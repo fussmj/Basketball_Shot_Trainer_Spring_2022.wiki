@@ -79,6 +79,13 @@ This one is self explanatory.
 [https://realpython.com/intro-to-pyenv/#using-pyenv-to-install-python](https://realpython.com/intro-to-pyenv/#using-pyenv-to-install-python)
 
 
+### Pandas
+
+Two information sites that are useful for learning Pandas methods
+
+[]
+
+
 
 
 
